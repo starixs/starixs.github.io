@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StarDive Install (formerly SeedDive)</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://starixs.github.io/StarDive/en/install/">
+  <meta http-equiv="refresh" content="0; url=https://starixs.github.io/StarDive/en/install/">
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      background: #0b1020;
+      color: #e8edf7;
+    }
+    main {
+      max-width: 520px;
+      text-align: center;
+      line-height: 1.6;
+    }
+    h1 { font-size: 1.35rem; margin: 0 0 12px; }
+    p { margin: 8px 0; color: #b7c2d6; font-size: 0.95rem; }
+    a { color: #7cc4ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .btn {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      background: #2563eb;
+      color: #fff;
+      font-weight: 500;
+    }
+    .btn:hover { background: #1d4ed8; text-decoration: none; }
+  </style>
+  <script>
+    (function () {
+      var target = 'https://starixs.github.io/StarDive/en/install/';
+      var next = target + window.location.search + window.location.hash;
+      window.location.replace(next);
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <h1>SeedDive is now StarDive</h1>
+    <p>正在跳转到 StarDive 安装页……</p>
+    <p>Redirecting to StarDive install guide...</p>
+    <p><a class="btn" id="fallback-link" href="https://starixs.github.io/StarDive/en/install/">前往 StarDive / Go to StarDive</a></p>
+    <p><a href="https://starixs.github.io/StarDive/en/install/">https://starixs.github.io/StarDive/en/install/</a></p>
+  </main>
+  <script>
+    (function () {
+      var a = document.getElementById("fallback-link");
+      if (a) a.href = 'https://starixs.github.io/StarDive/en/install/' + window.location.search + window.location.hash;
+    })();
+  </script>
+</body>
+</html>
